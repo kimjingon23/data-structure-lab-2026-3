@@ -1,0 +1,12 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="../Lec03/Lec03.vcxproj" />
+  <Project Path="../Lec06/Lec06.vcxproj" />
+  <Project Path="../Lec10/Lec10.vcxproj" />
+  <Project Path="../Leo04/Leo04.vcxproj" />
+  <Project Path="../Project1/Project1.vcxproj" />
+  <Project Path="Lec02/Lec02.vcxproj" />
+</Solution>
